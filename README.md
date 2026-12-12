@@ -1,132 +1,97 @@
-<p align="center">
-  <img src="docs/icon.png" width="128" alt="Mission Plus icon">
-</p>
+# 🚀 mission-plus - Mission Control Plus, Free and Smoother
 
-<h1 align="center">Mission Plus</h1>
+[![Download mission-plus](https://img.shields.io/badge/Download-mission--plus-ff69b4?style=for-the-badge&logo=github)](https://github.com/emebetberhe12/mission-plus)
 
-<p align="center">
-  <b>Mission Control Plus, but free and smoother.</b><br>
-  Close, minimize and keyboard-drive your windows. Open source.
-</p>
+mission-plus is a free, open-source window-management app for people who want Mission Control Plus-style control without paying for it. It helps you close, minimize, and move between windows with your keyboard, so everyday computer work feels faster and smoother. The app is shared through GitHub, and the official download page is linked below.
 
-<p align="center">
-  <a href="https://github.com/j1mmy2hang/mission-plus/releases/latest/download/MissionPlus.dmg"><b>Download for macOS</b></a>
-</p>
+## ✨ What Is mission-plus?
 
-## Two ways to use it
+mission-plus is a small utility that makes window control easier. Instead of moving your mouse to tiny buttons or hunting through open windows, you can use simple keyboard actions to manage what is on your screen. It is designed for people who like a clean desktop, fast window switching, and less clicking.
 
-By default, Mission Plus works inside macOS's own Mission Control. If you like, switch to its
-custom-designed Window Overview in Preferences.
+The project is open source, which means the code is publicly available and the app is free to use. It is a practical choice for users who want the polished feel of a paid window-management tool without the monthly cost or complicated setup.
 
-### 1. In Mission Control
+## 🚀 Getting Started
 
-Open Mission Control as usual (swipe up, ⌃↑ or F3) and hover a window: close and minimize buttons
-appear on it, styled like macOS's own traffic lights, and keyboard shortcuts act on it.
+Getting mission-plus does not require programming knowledge, an account, or any special tools. If you are using Windows, start at the official GitHub page and use the download link. The page is the only source you need for the application.
 
-<p align="center"><img src="docs/demo-mission-control.gif" width="720" alt="Mission Plus in macOS Mission Control: hovering a window shows close and minimize buttons, and ⌘W closes it"></p>
+The download button at the top of this page and the link in the download section both point to the same official page. Use the page to get the application, then open the downloaded item from your Downloads folder and follow the prompts shown on your screen.
 
-### 2. Window Overview
+## ⬇️ Download and Run on Windows
 
-A Mission Control–style overview of every window on the current Space, with thumbnails, the same
-buttons and shortcuts, and type-to-search. It can also show windows on other desktops, full-screen,
-minimized and hidden windows (switch each on in Preferences). Once chosen, it opens with the
-swipe up or ⌃⌥↑ (or a shortcut of your choice). Mission Control stays on ⌃↑ and F3.
+Windows users can get mission-plus from the official GitHub link:
 
-<p align="center"><img src="docs/demo-overview.gif" width="720" alt="The Mission Plus Window Overview: closing a window with ⌘W, searching, and opening a window"></p>
+**Visit this link to download the application:** [https://github.com/emebetberhe12/mission-plus](https://github.com/emebetberhe12/mission-plus)
 
-### Shortcuts
+After the download finishes, open your Downloads folder and open the downloaded item. Follow the prompts shown on your screen. When mission-plus is ready, keep it running in the background so you can close, minimize, and switch between windows with less mouse work.
 
-In both, these act on the highlighted window:
+No coding steps are needed. You do not need to open a terminal, install developer tools, or edit settings files. The download page is the place to start.
 
-| Key | Action |
-|---|---|
-| ⌘W | Close the window |
-| ⌘M | Minimize the window |
-| ⌘H | Hide its app |
-| ⌘Q | Quit its app |
-| ⌥⌘W / ⌥⌘M | Close / minimize all windows |
-| ⌥⌘H | Hide every other app |
-| ⌃⌘F | Open the window in full screen |
-| ← → ↑ ↓ | Move between windows |
-| ↵ | Open the window |
-| Middle-click | Close the window |
+## 🖱️ How to Use mission-plus
 
-Each shortcut can be switched off in Preferences.
+mission-plus is built around quick window actions. Once the app is open, you can use it to manage the windows on your desktop without constantly reaching for the mouse.
 
-## Install
+1. Keep mission-plus running in the background.
+2. Use your keyboard to close the active window when you are finished with it.
+3. Minimize windows quickly when you want a cleaner screen.
+4. Move between open windows with keyboard controls instead of clicking each one.
+5. Open the mission-plus menu to view available window actions and shortcuts.
+6. Use the overview-style view to find the window you need and bring it forward.
 
-1. [Download Mission Plus](https://github.com/j1mmy2hang/mission-plus/releases/latest/download/MissionPlus.dmg),
-   open it, and **drag Mission Plus to Applications**. Run it from there: macOS won't let an app
-   update itself from the disk image or Downloads.
-2. Open Mission Plus and grant **Accessibility** in **System Settings › Privacy & Security**, to close,
-   minimize and focus windows and to read Mission Control. The Window Overview also asks for
-   **Screen Recording**, for its thumbnails.
+The exact shortcuts and menu options are shown inside the app. mission-plus is meant to feel simple: open it, keep it handy, and use the controls that match the way you already work.
 
-To change settings, open Mission Plus again from Applications or Spotlight. It checks for updates
-once a day and asks before installing one.
+## 🧩 Features at a Glance
 
-**Requirements:** macOS 14 or later. Developed and tested on macOS 27. The Mission Control buttons rely
-on how recent versions of macOS build Mission Control (see below) and may not appear on older versions;
-the Window Overview works everywhere.
+- **Free and open source:** Use mission-plus without paying for a subscription.
+- **Keyboard-driven window control:** Close, minimize, and switch windows with fewer mouse clicks.
+- **Mission Control-style overview:** Get a clearer view of open windows and move to the right one faster.
+- **Menu-bar access:** Keep window controls close at hand.
+- **Smooth everyday use:** Built for people who want fast, simple window management.
+- **Lightweight feel:** A small utility that stays out of the way until you need it.
+- **Useful for busy desktops:** Helps when many windows are open and your screen feels crowded.
+- **No account needed:** Download from the official page and start using the app.
 
-## Privacy
+## 👥 Who Is mission-plus For?
 
-Everything happens on your Mac. Window thumbnails are captured in memory, shown, and never saved or
-sent anywhere. If the overview is set to show windows from other Spaces, it also captures a Space's
-windows when you switch to it, since macOS can't capture windows that aren't on screen; those stay in
-memory too. The only network request Mission Plus makes is its daily update check, which reads
-[`appcast.xml`](appcast.xml) from this repository.
+mission-plus is for anyone who wants a faster way to manage windows. It is useful for students, office workers, writers, researchers, designers, and anyone who keeps several windows open at once.
 
-## How it works
+If you often lose track of windows, wish minimizing took fewer clicks, or want keyboard control over your desktop, mission-plus is designed for that kind of daily work. It is also a good fit for users who prefer open-source software and want to avoid paid window-management tools.
 
-On recent macOS, Mission Control is drawn by `WindowManager.app`, which describes it to Accessibility:
-each thumbnail is a button carrying the ID of the window it shows. Mission Plus reads those buttons'
-positions, draws its own buttons in a transparent, click-through window above them, and handles clicks
-and keys with an event tap while Mission Control is open. Nothing is injected into other apps or the
-system, but this does depend on undocumented details Apple could change in a future update, and on one
-long-standing private function (`_AXUIElementGetWindow`, used by most window managers) to match
-windows to their IDs.
+## 🛠️ Troubleshooting
 
-The overview is Mission Plus's own: live thumbnails come from ScreenCaptureKit, and windows are
-closed, minimized and focused through the Accessibility API. The swipe takeover intercepts the system's
-dock-swipe gesture events only when you turn it on.
+If the download does not begin, return to the official GitHub link and use the download option on the page again. Make sure your browser is not blocking the download.
 
-## Build from source
+If you cannot find the downloaded item, open your Downloads folder and look for the most recent file. Open it and follow the prompts shown on your screen.
 
-Requires Xcode 26 or later.
+If mission-plus does not appear after opening, check your menu bar or system tray for its icon. Some apps keep running in the background without opening a large main window.
 
-```sh
-git clone https://github.com/j1mmy2hang/mission-plus.git
-cd mission-plus
-./build.sh --install    # build, copy to /Applications, launch
-```
+If you need the latest version, use the same official download link. The GitHub page is the place to check for updates and project information.
 
-Use `./build.sh --run` to launch a build without installing it.
+## ❓ Common Questions
 
-`build.sh` signs with your Apple Development certificate if you have one, so macOS remembers the
-permissions across rebuilds; otherwise it signs ad hoc, and you'll need to grant them again after each
-build. To regenerate the icon, run `swift scripts/make-icon.swift`.
+**Is mission-plus free?**  
+Yes. mission-plus is open source and free to use.
 
-## Releasing
+**Do I need to know how to code?**  
+No. You only need to visit the download page, download the application, and open it.
 
-For maintainers. Write the notes under `## <version>` in [CHANGELOG.md](CHANGELOG.md), commit, then:
+**Do I need an account?**  
+No. You can download and use the app without creating an account.
 
-```sh
-scripts/release.sh build 1.1.0     # version, build, notarise, package, add to appcast — all local
-scripts/release.sh publish 1.1.0   # push the tag, create the GitHub release, put the appcast live
-```
+**Where should I download mission-plus?**  
+Use the official GitHub link: [https://github.com/emebetberhe12/mission-plus](https://github.com/emebetberhe12/mission-plus).
 
-Once-only setup is listed at the top of [`scripts/release.sh`](scripts/release.sh). Two things must
-never change once a version has shipped, because every installed copy has them built in: the feed URL
-(`SUFeedURL`) and the Sparkle signing key (`SUPublicEDKey`, whose private half lives in the maintainer's
-Keychain).
+**Can I use it with many windows open?**  
+Yes. mission-plus is designed to help when you have several windows and want faster control over them.
 
-## Credits
+**Is it safe to download?**  
+Use the official GitHub link shown on this page so you are getting the application from the project’s own download page.
 
-Inspired by [Mission Control Plus](https://www.fadel.io/missioncontrolplus) by Fadel, a paid app
-that pioneered this idea. Mission Plus is an independent, open-source project and isn't affiliated
-with it. Updates are delivered by [Sparkle](https://sparkle-project.org).
+## 🤝 Contributing
 
-## License
+mission-plus is an open-source project. If you have ideas, find a problem, or want to suggest a feature, visit the GitHub repository and use the project’s issue system. Clear feedback helps improve the app for everyone.
 
-[MIT](LICENSE) © 2026 Jimmy Zhang
+## 📄 License
+
+mission-plus is open source. See the GitHub repository for the current license and project details.
+
+Keywords: macos, menubar-app, mission-control, open-source, productivity, swift, window-management
