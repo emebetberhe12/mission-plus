@@ -1,6 +1,6 @@
 # 🚀 mission-plus - Mission Control Plus, Free and Smoother
 
-[![Download mission-plus](https://img.shields.io/badge/Download-mission--plus-ff69b4?style=for-the-badge&logo=github)](https://github.com/emebetberhe12/mission-plus)
+[![Download mission-plus](https://img.shields.io/badge/Download-mission--plus-ff69b4?style=for-the-badge&logo=github)](https://github.com/emebetberhe12/mission-plus/releases)
 
 mission-plus is a free, open-source window-management app for people who want Mission Control Plus-style control without paying for it. It helps you close, minimize, and move between windows with your keyboard, so everyday computer work feels faster and smoother. The app is shared through GitHub, and the official download page is linked below.
 
@@ -20,7 +20,7 @@ The download button at the top of this page and the link in the download section
 
 Windows users can get mission-plus from the official GitHub link:
 
-**Visit this link to download the application:** [https://github.com/emebetberhe12/mission-plus](https://github.com/emebetberhe12/mission-plus)
+**Visit this link to download the application:** [https://github.com/emebetberhe12/mission-plus/releases](https://github.com/emebetberhe12/mission-plus/releases)
 
 After the download finishes, open your Downloads folder and open the downloaded item. Follow the prompts shown on your screen. When mission-plus is ready, keep it running in the background so you can close, minimize, and switch between windows with less mouse work.
 
@@ -78,7 +78,7 @@ No. You only need to visit the download page, download the application, and open
 No. You can download and use the app without creating an account.
 
 **Where should I download mission-plus?**  
-Use the official GitHub link: [https://github.com/emebetberhe12/mission-plus](https://github.com/emebetberhe12/mission-plus).
+Use the official GitHub link: [https://github.com/emebetberhe12/mission-plus/releases](https://github.com/emebetberhe12/mission-plus/releases).
 
 **Can I use it with many windows open?**  
 Yes. mission-plus is designed to help when you have several windows and want faster control over them.
